@@ -10,7 +10,6 @@ title: Project Credits
 ## Project Staff
 * **[Murfasa Curry](//keybase.io/murfasa)** — ***Documentation Manager, Contributor***
 * **Justin Farmer** — ***Test Engineer***
-
 * **[Katherine Moss](//keybase.io/Cambridgeport90)** — ***Accessibility Manager, Contributor***
 * **[Brennen Stapleton](//keybase.io/termanator1128)** — ***Co-Revitalizer, Developer***
 
