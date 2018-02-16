@@ -13,3 +13,14 @@ title: Recommended Hosting Providers
 | Host          | Price         | Specs    |
 | ------------- |:-------------:| --------:|
 | HostBlast     | $0.50         | 1 GB SSD |
+
+# Unsupported FREE Hosting Providers
+| Host |
+| -------------
+| All Free Hosting Methods
+
+# Unsupported PAID Hosting Providers
+| Host |
+|--------------
+| Citadel
+| DigitalOcean
