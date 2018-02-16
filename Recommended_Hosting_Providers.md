@@ -23,3 +23,4 @@ title: Recommended Hosting Providers
 | Host |
 |--------------
 | Citadel
+| DigitalOcean
