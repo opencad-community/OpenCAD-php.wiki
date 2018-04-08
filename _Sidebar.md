@@ -14,7 +14,7 @@
     * Shared Environment Deployment Methods
           * [cPanel Shared Hosting](cPanel-Shared-Hosting)
 		  * [cPanel Video Guide](cPanel-Video-Guide)
-    * [Install OpenCAD](Install-OpenCAD)
+    * [Windows Install Guide](Windows-Install-Guide)
 4. [Permissions](Permissions)
 5. [Code of Conduct](Code-of-Conduct)
 6. [Contributing](Contributing)
