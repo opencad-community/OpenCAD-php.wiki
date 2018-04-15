@@ -7,6 +7,8 @@ title: cPanel Hosting
 * MySQL database access
 * File Manager with zip extract feature
 
+[Google Doc link](https://docs.google.com/document/d/e/2PACX-1vS3c-Bf1PVZP-7mFTUi7qO0NvDl_ZTeKXzZzSlr_Dv_ybApwI6Nnv44wnA-8Edcajhchz7_-KzFzJbw/pub)
+
 ## Let's Get Started
 ### Installation
 1. Download the files from the [OpenCAD-php](https://github.com/StormlightTech/openCAD-php) Github such as so:
